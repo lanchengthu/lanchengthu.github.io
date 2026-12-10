@@ -70,6 +70,7 @@ LinkedIn: www.linkedin.com/in/lancheng-qin-zgclab
 
 ## News and Updates
 
+- **Dec 2026:** our work *Looking into the Looking Glass: Understanding LG Usage and Enabling Availability-Aware Query Delegation* has been accepted to [<span style="color:blue;">IEEE INFOCOM 2027</span>](https://infocom2027.ieee-infocom.org/accepted-paper-list-main-conference).
 - **Nov 2026:** Our work [<span style="color:blue;">*Source Address Validation in Inter-domain Networks Gap Analysis, Problem Statement, and Requirements*</span>](https://datatracker.ietf.org/doc/draft-ietf-savnet-inter-domain-problem-statement/) has been approved for publication as an RFC! 
 - **Sep 2026:** Our RPKI Relying Party Implementation [<span style="color:blue;">*panda-rpki*</span>](https://panda-rpki.cn) is about to be open-sourced!!
 - **June 2026:** Our work [<span style="color:blue;">*Source Address Validation in Intra-domain Networks Gap Analysis, Problem Statement, and Requirements*</span>](https://datatracker.ietf.org/doc/draft-ietf-savnet-intra-domain-problem-statement/) has been approved for publication as an RFC! 
