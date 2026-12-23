@@ -6,7 +6,7 @@ layout: page
 
 <img src="https://lanchengthu.github.io/lancheng.jpg" class="floatpic" width="360" height="480">
 
-Lancheng Qin is currently an Assistant Researcher at Zhongguancun Laboratory. His research interests include routing security, source address validation, and network measurement. 
+Lancheng Qin is currently an Associate Researcher at Zhongguancun Laboratory. His research interests include routing security, source address validation, and network measurement. 
 
 He currently serves as the Secretary of the IETF GROW Working Group. His research has been published in venues including ISOC NDSS, USENIX Security, and IEEE INFOCOM. He is also an author of RFC10078 and multiple IETF WG documents. He has served as a TPC member for USENIX Security, ACM CCS, and APNIC conference. 
 
@@ -18,7 +18,8 @@ LinkedIn: www.linkedin.com/in/lancheng-qin-zgclab
 
 ## Academic Background
 
-- **Jul 2024 - Now:** *Assistant Researcher* in Zhongguancun Laboratory
+- **Nov 2026 - Now:** *Associate Researcher* in Zhongguancun Laboratory
+- **Jul 2024 - Nov 2026:** *Assistant Researcher* in Zhongguancun Laboratory
 - **Sep 2019 - Jun 2024:** *Ph.D Student* in Tsinghua University
 - **Sep 2015 - Jun 2019:** *Undergraduate Student* in Beijing Institute of Technology
 
