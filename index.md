@@ -18,8 +18,8 @@ LinkedIn: www.linkedin.com/in/lancheng-qin-zgclab
 
 ## Academic Background
 
-- **Nov 2026 - Now:** *Associate Researcher* in Zhongguancun Laboratory
-- **Jul 2024 - Nov 2026:** *Assistant Researcher* in Zhongguancun Laboratory
+- **Dec 2026 - Now:** *Associate Researcher* in Zhongguancun Laboratory
+- **Jul 2024 - Dec 2026:** *Assistant Researcher* in Zhongguancun Laboratory
 - **Sep 2019 - Jun 2024:** *Ph.D Student* in Tsinghua University
 - **Sep 2015 - Jun 2019:** *Undergraduate Student* in Beijing Institute of Technology
 
